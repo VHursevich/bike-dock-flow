@@ -1,0 +1,8 @@
+ticket,src,dst,depart,arrive
+a,Museum,Canal,2,7
+b,Museum,Canal,3,8
+c,Museum,Library,5,9
+d,Library,Museum,7,10
+e,Canal,Museum,13,16
+f,Canal,Library,14,20
+g,Library,Canal,20,23
